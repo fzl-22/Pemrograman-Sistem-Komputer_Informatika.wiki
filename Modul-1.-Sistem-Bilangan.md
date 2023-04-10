@@ -12,7 +12,7 @@ Dalam operasi bilangan biner, terdapat istilah penting, yaitu `carry` (bilangan 
    01  <-- carry
    547
     25 +
-   ----
+  ----
    572
 ```
 
@@ -39,7 +39,7 @@ Sebagai contoh, $1101+101$ apabila dijumlahkan akan menghasilkan $10010$.
    101  <-- carry
    1101
     101 +
-   -----
+  -----
   10010
 ```
 
@@ -78,7 +78,7 @@ Karena untuk melakukan pengurangan bilangan biner kita perlu mengubah suatu bila
 	
 	010010
 	     1 + <-- jumlahkan dengan 1 pada posisi LSB
-	-------
+	------
 	010011   <-- bentuk 2's komplemen dari bilangan biner asal
 	```
 
@@ -141,7 +141,7 @@ Dari perhitungan di atas, didapat hasil 1110110. Perhatikan bahwa sign bit = 1 (
 magnitude (2'c) --> 110110
 1'c             --> 001001
                          1 +
-	                ------
+	             ------
 asli            --> 001010 
 ```
 
