@@ -180,7 +180,7 @@ Didapatkan bahwa hasil kalinya adalah $1100011_2$, yaitu $99_{10}$.
 Pembagian bilangan biner dengan bilangan biner lainnya juga sama mudahnya karena hanya melibatkan digit 0 dan 1. Beberapa hal berikut perlu diingat:
 - $0\div 1= 0$
 - $1\div1=1$ 
-- Selain itu, pembagian oleh 0 terdefinisi.
+- Selain itu, pembagian oleh 0 tak terdefinisi.
 
 Sebagai contoh, berikut ada operasi pembagian bilangan biner dari 99 dengan 11.
 
