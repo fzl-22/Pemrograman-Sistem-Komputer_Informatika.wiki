@@ -30,8 +30,8 @@ Dalam operasi penjumlahan bilangan biner, beberapa fakta berikut perlu diketahui
 - $0+0=0$
 - $0+1=1$
 - $1+0=1$
-- $1+1=10$ ⟶ $0$ dan carry $1$ ditempatkan pada posisi berikutnya
-- $1+1+1=11$ ⟶ $1$ dan carry $1$ ditempatkan pada posisi berikutnya.
+- $1+1=10$ ⟶ hasil $0$ dan carry $1$ ditempatkan pada posisi berikutnya
+- $1+1+1=11$ ⟶ hasil $1$ dan carry $1$ ditempatkan pada posisi berikutnya.
 
 Sebagai contoh, $1101+101$ apabila dijumlahkan akan menghasilkan $10010$.
 
