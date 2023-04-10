@@ -170,8 +170,10 @@ Sebagai contoh adalah perkalian bilangan biner dari $99_{10}$ dengan $11_{10}$:
     0000
    1001   +
    -------
-   1100011     <-- hasil akhir = 99
+   1100011     <-- hasil kali = 99
 ```
+
+Didapatkan bahwa hasil kalinya adalah $1100011_2$, yaitu $99_{10}$.
 
 ## 2.4 Pembagian Bilangan Biner
 
@@ -183,7 +185,7 @@ Pembagian bilangan biner dengan bilangan biner lainnya juga sama mudahnya karena
 Sebagai contoh, berikut ada operasi pembagian bilangan biner dari 99 dengan 11.
 
 ```
-           0001001  <-- hasil bagi
+           0001001  <-- hasil bagi (9)
           ________
     1011 / 1100011
            1011 -
@@ -194,4 +196,4 @@ Sebagai contoh, berikut ada operasi pembagian bilangan biner dari 99 dengan 11.
            0000000
 ```
 
-Didapatkan bahwa hasilnya adalah $1001_2$, yaitu $9_{10}$
+Didapatkan bahwa hasil baginya adalah $1001_2$, yaitu $9_{10}$.
