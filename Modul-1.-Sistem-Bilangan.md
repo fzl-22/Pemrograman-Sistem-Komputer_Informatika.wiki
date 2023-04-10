@@ -193,3 +193,5 @@ Sebagai contoh, berikut ada operasi pembagian bilangan biner dari 99 dengan 11.
            -------
            0000000
 ```
+
+Didapatkan bahwa hasilnya adalah $1001_2$, yaitu $9_{10}$
