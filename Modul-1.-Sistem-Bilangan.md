@@ -13,7 +13,7 @@ Dalam operasi bilangan biner, terdapat istilah penting, yaitu `carry` (bilangan 
    547
     25 +
   ----
-   572
+   572 <-- hasil
 ```
 
 Pada penjumlahan desimal (basis $r=10$) 547 dengan 25, langkah-langkahnya adalah sebagai berikut:
