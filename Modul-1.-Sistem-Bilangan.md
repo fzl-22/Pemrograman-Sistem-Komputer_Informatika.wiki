@@ -1,6 +1,6 @@
 # 1. Pengenalan Sistem Bilangan
 
-Pengenalan sistem bilangan dapat dilihat di modul berikut: [Modul 1 Part 1](https://github.com/fzl-22/Pemrograman-Sistem-Komputer_Informatika/blob/master/Modul%201/MODUL%20I%20(part%201).%20SISTEM%20BILANGAN.pdf).
+Pengenalan sistem bilangan dapat dilihat di modul berikut: [**Modul 1 Part 1**](https://github.com/fzl-22/Pemrograman-Sistem-Komputer_Informatika/blob/master/Modul%201/MODUL%20I%20(part%201).%20SISTEM%20BILANGAN.pdf).
 
 # 2. Operasi Bilangan Biner
 
