@@ -197,3 +197,24 @@ Sebagai contoh, berikut ada operasi pembagian bilangan biner dari 99 dengan 11.
 ```
 
 Didapatkan bahwa hasil baginya adalah $1001_2$, yaitu $9_{10}$.
+
+# Tugas
+1. Konversikan bilangan-bilangan di bawah ini menjadi bilangan dengan basis yang diminta oleh soal:
+		a. $101011_2=\quad ? \quad (\text{basis}\ 16)$
+		b. $3F_{16}=\quad ? \quad (\text{basis}\ 8)$
+		c. $34_8=\quad ?\quad (\text{basis}\ 10)$
+		d. $28_{16}=\quad ? \quad (\text{basis}\ 2)$
+
+2. Carilah *1's complement* dan *2's complement* dari bilangan-bilangan berikut ini:
+		a. $100111_2$
+		b. $1100111_2$
+
+3. Selesaikanlah operasi-operasi aritmatika di bawah ini dengan menggunakan operasi bilangan biner:
+		a. $11011_2+1111_2=\quad ? \quad$
+		b. $10101_2-11011=\quad ? \quad$
+		c. $1101\times 11=\quad ? \quad$
+		d. $111000\div 101=\quad ? \quad$
+
+Note:
+1. Kerjakan dalam waktu 90 menit di kertas beserta cara/proses perhitungan, apabila kesulitan silakan panggil asisten praktikum untuk bantuan.
+2. Apabila sudah selesai, berikan kertas jawaban ke asisten praktikum untuk diberi nilai.
