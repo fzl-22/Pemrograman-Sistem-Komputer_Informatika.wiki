@@ -213,9 +213,9 @@ Didapatkan bahwa hasil baginya adalah $1001_2$, yaitu $9_{10}$.
 3. Selesaikanlah operasi-operasi aritmatika di bawah ini dengan menggunakan operasi bilangan biner:
 
    - $11011_2+1111_2=\quad ? \quad$
-   - $10101_2-11011=\quad ? \quad$
-   - $1101\times 11=\quad ? \quad$
-   - $111000\div 101=\quad ? \quad$
+   - $10101_2-11011_2=\quad ? \quad$
+   - $1101_2\times 11_2=\quad ? \quad$
+   - $111000_2\div 101_2=\quad ? \quad$
 
 Note:
 1. Kerjakan dalam waktu 90 menit di kertas beserta cara/proses perhitungan, apabila kesulitan silakan panggil asisten praktikum untuk bantuan.
