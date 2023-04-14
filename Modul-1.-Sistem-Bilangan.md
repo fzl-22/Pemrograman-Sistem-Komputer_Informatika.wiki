@@ -159,7 +159,7 @@ Namun, ada beberapa hal yang perlu diingat yaitu:
 - $1\times 0=0$
 - $1\times 1=1$
 
-Sebagai contoh adalah perkalian bilangan biner dari $99_{10}$ dengan $11_{10}$:
+Sebagai contoh adalah perkalian bilangan biner dari $9_{10}$ dengan $11_{10}$:
 
 ```
       1001     <-- multiplicand = 9
