@@ -89,7 +89,7 @@ Untuk IF-02-03. Tugas ini dikumpulkan pada:
 3. Buatlah tabel kebenaran dan diagram logika untuk fungsi berikut:
  * F1 = xy + (y (xz’))
  * F2 = (z (xyz’)) + (xz) + (yz)’
-4. Sederhanakan Fungsi Aljabar Boolean berikut:
+4. Sederhanakan Fungsi Aljabar Boolean berikut dengan menggunakan Karnaugh Map:
  * A’(BC+AB. BA’)
  * ((A+B’+C’)’) . ((A’+B+C’)’)
 
