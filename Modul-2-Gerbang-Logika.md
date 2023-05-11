@@ -76,10 +76,6 @@ Gerbang logika adalah proses pengolahan input bilangan biner dengan teori matema
 ![](https://github.com/fzl-22/Pemrograman-Sistem-Komputer_Informatika/blob/master/Assets/Picture3.jpg)
 
 ## soal modul
-Untuk IF-02-03. Tugas ini dikumpulkan pada:
-- Tanggal 12 Mei 2023 pukul 13.15 (saat masuk praktikum, tidak ada toleransi keterlambatan)
-- Dikerjakan di kertas folio bersama dengan anggota kelompok yang sudah dibentuk sebelumnya.
-
 1. Gambarkan rangkaian gerbang dari fungsi berikut 
  *  Q = ( AB’) + (A’C) + (ABC)
  *  Q = ((AB)’C) (ABC)(A(BC)’)
