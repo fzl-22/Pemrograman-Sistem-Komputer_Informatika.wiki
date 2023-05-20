@@ -1,6 +1,3 @@
-# Modul III
-# Gerbang Logika Kombinasi
-
 Tujuan: 
 1.	Mengetahui Apa Gerbang Logika Kombinasi
 2.	Memahami Kaitan Aljabar Boolean dengan Logika Kombinasi
